@@ -1,0 +1,4 @@
+[
+  { "name": "Milk", "price": 3.5, "quantity": 2, "category": "Dairy" },
+  { "name": "Bread", "price": 2.0, "quantity": 1, "category": "Bakery" }
+]
